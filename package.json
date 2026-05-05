@@ -1,0 +1,17 @@
+{
+  "name": "team-task-manager",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"cd backend && uvicorn app.main:app --reload --port 8080\" \"npm -w frontend run dev\"",
+    "build": "npm -w frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

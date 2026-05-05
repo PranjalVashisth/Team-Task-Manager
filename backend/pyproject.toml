@@ -1,0 +1,21 @@
+[project]
+name = "team-task-manager-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "SQLAlchemy>=2.0",
+  "psycopg[binary]>=3.2",
+  "alembic>=1.13",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "python-jose[cryptography]>=3.3",
+  "passlib[bcrypt]>=1.7",
+  "email-validator>=2.1",
+  "python-multipart>=0.0.9"
+]
+
+[tool.uvicorn]
+factory = false
+
